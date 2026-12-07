@@ -1,0 +1,27 @@
+name: RecodeGram
+options:
+  deploymentTarget: "14.0"
+  bundleIdPrefix: org.recodegram
+targets:
+  RecodeGram:
+    type: application
+    platform: iOS
+    sources:
+      - RecodeGram
+    info:
+      path: RecodeGram/Info.plist
+      properties:
+        CFBundleDisplayName: RecodeGram
+        CFBundleName: RecodeGram
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: org.recodegram.ios
+      CODE_SIGNING_ALLOWED: NO
+      CODE_SIGNING_REQUIRED: NO
+      CODE_SIGN_IDENTITY: ""
+      SWIFT_VERSION: "5.0"
+      TARGETED_DEVICE_FAMILY: "1,2"
